@@ -1,0 +1,24 @@
+# ChromaDB local vector storage
+chroma/
+server/chroma/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated files
+node_modules/
+dist/
+build/
+
+# Playwright test output
+client/test-results/
+client/playwright-report/
+
+# Uploaded documents
+server/uploads/
+
+# Local ChromaDB
+chroma/
+server/chroma/

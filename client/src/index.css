@@ -1,0 +1,120 @@
+
+/* Defines Nexora AI's global design system. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+
+  --color-brand-50: #f3f1ff;
+  --color-brand-100: #eeecff;
+  --color-brand-500: #635bdb;
+  --color-brand-600: #5146c7;
+  --color-brand-700: #4338a8;
+  --color-primary: #5146c7;
+  --color-purple-50: #f3f1ff;
+  --color-purple-100: #eeecff;
+  --color-purple-200: #dddafe;
+  --color-purple-300: #b9b3f5;
+  --color-purple-400: #887fe9;
+  --color-purple-500: #635bdb;
+  --color-purple-600: #5146c7;
+  --color-purple-700: #4338a8;
+  --color-purple-800: #342a86;
+  --color-purple-900: #2c236b;
+  --color-indigo-50: #f3f1ff;
+  --color-indigo-100: #eeecff;
+  --color-indigo-200: #dddafe;
+  --color-indigo-300: #b9b3f5;
+  --color-indigo-400: #887fe9;
+  --color-indigo-500: #635bdb;
+  --color-indigo-600: #5146c7;
+  --color-indigo-700: #4338a8;
+  --color-indigo-800: #342a86;
+  --color-indigo-900: #2c236b;
+
+  --color-background: #f7f7fb;
+  --color-surface: #ffffff;
+  --color-foreground: #202235;
+  --color-muted: #777b91;
+  --color-border: #e7e8ef;
+
+  --color-success: #15966b;
+  --color-warning: #d99526;
+  --color-danger: #dc5555;
+}
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #202235;
+  background: #f7f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #eeecff;
+  color: #5146c7;
+}
+
+
+/* Provides consistent responsive sizing and prevents horizontal page overflow. */
+
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Consistent scrollbar styling for the navigation sidebar. */
+aside {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}
+
+aside::-webkit-scrollbar {
+  width: 5px;
+}
+
+aside::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 10px;
+}
+
+aside::-webkit-scrollbar-track {
+  background: transparent;
+}
